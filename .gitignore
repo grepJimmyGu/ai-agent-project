@@ -55,18 +55,11 @@ config/api-keys/*.secret
 # Data Files
 data/
 *.csv
-# Exclude large JSON data files but keep config JSON files
-enriched_chunks/*.json
-processed_10k/**/*.json
-sec-edgar-filings/
+*.json
 *.parquet
 *.db
 *.sqlite
 *.sqlite3
-# Keep small JSON config files
-!**/config/*.json
-!**/summary.json
-!**/meta.json
 
 # Logs
 logs/
@@ -97,8 +90,26 @@ models/*.pth
 
 # Vector Store
 qdrant_data/
-vector_store/
 qdrant_storage/
+vector_store/
+
+# SEC Filings (large data files)
+sec-edgar-filings/
+
+# Processed and enriched data (can be regenerated)
+processed_10k/
+enriched_chunks/
+stock_data_may_oct/
+
+# Database files
+*.db
+financials.db
+
+# JSON data files (large)
+*_filings_summary.json
+*_enriched_chunks.json
+*_enrichment_summary.json
+langchain_sqldb_info.json
 
 # Documentation Build
 docs/_build/
