@@ -1,0 +1,49 @@
+{
+  "company_ticker": "KLAC",
+  "total_files": 6,
+  "total_size_mb": 64.31945419311523,
+  "by_type": {
+    "0000319201-25-000034": {
+      "count": 1,
+      "total_size_mb": 10.573166847229004,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000319201-25-000006": {
+      "count": 1,
+      "total_size_mb": 12.45344066619873,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000319201-24-000027": {
+      "count": 1,
+      "total_size_mb": 11.67431926727295,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000319201-25-000012": {
+      "count": 1,
+      "total_size_mb": 12.635482788085938,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000319201-25-000024": {
+      "count": 1,
+      "total_size_mb": 16.56639003753662,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000319201-25-000031": {
+      "count": 1,
+      "total_size_mb": 0.4166545867919922,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

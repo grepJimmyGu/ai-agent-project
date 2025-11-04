@@ -1,0 +1,49 @@
+{
+  "company_ticker": "META",
+  "total_files": 6,
+  "total_size_mb": 52.56871700286865,
+  "by_type": {
+    "0001326801-25-000054": {
+      "count": 1,
+      "total_size_mb": 8.672330856323242,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-036791": {
+      "count": 1,
+      "total_size_mb": 9.692366600036621,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001326801-24-000081": {
+      "count": 1,
+      "total_size_mb": 10.330986022949219,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-047240": {
+      "count": 1,
+      "total_size_mb": 9.836833000183105,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001326801-25-000017": {
+      "count": 1,
+      "total_size_mb": 13.576736450195312,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-047114": {
+      "count": 1,
+      "total_size_mb": 0.45946407318115234,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "company_ticker": "EQIX",
+  "total_files": 6,
+  "total_size_mb": 106.22242259979248,
+  "by_type": {
+    "0001628280-25-021086": {
+      "count": 1,
+      "total_size_mb": 16.784198760986328,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-24-044355": {
+      "count": 1,
+      "total_size_mb": 16.85059356689453,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001101239-25-000029": {
+      "count": 1,
+      "total_size_mb": 16.445401191711426,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001101239-25-000062": {
+      "count": 1,
+      "total_size_mb": 16.838802337646484,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-005126": {
+      "count": 1,
+      "total_size_mb": 38.41214084625244,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001101239-25-000061": {
+      "count": 1,
+      "total_size_mb": 0.8912858963012695,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

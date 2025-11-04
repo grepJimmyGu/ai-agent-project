@@ -1,0 +1,49 @@
+{
+  "company_ticker": "AA",
+  "total_files": 6,
+  "total_size_mb": 196.0302906036377,
+  "by_type": {
+    "0000950170-25-100979": {
+      "count": 1,
+      "total_size_mb": 19.751811981201172,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-25-061867": {
+      "count": 1,
+      "total_size_mb": 15.052136421203613,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001193125-25-253570": {
+      "count": 1,
+      "total_size_mb": 23.63819694519043,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-24-119557": {
+      "count": 1,
+      "total_size_mb": 16.759963989257812,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-25-024242": {
+      "count": 1,
+      "total_size_mb": 119.15221309661865,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001193125-25-246788": {
+      "count": 1,
+      "total_size_mb": 1.6759681701660156,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "db_path": "financials.db",
+  "connection_string": "sqlite:///financials.db",
+  "tables": [
+    "stock_metrics"
+  ],
+  "table_info": "\nCREATE TABLE stock_metrics (\n\tdate TIMESTAMP, \n\tsymbol TEXT, \n\topen REAL, \n\thigh REAL, \n\tlow REAL, \n\tclose REAL, \n\tvolume INTEGER, \n\trsi REAL, \n\tmacd REAL, \n\tmacd_signal REAL, \n\tmacd_histogram REAL, \n\tema_20 REAL, \n\tema_50 REAL, \n\tema_200 REAL, \n\tatr REAL, \n\tobv REAL, \n\taroon_up REAL, \n\taroon_down REAL\n)\n\n/*\n3 rows from stock_metrics table:\ndate\tsymbol\topen\thigh\tlow\tclose\tvolume\trsi\tmacd\tmacd_signal\tmacd_histogram\tema_20\tema_50\tema_200\tatr\tobv\taroon_up\taroon_down\n2025-05-01 00:00:00\tMSFT\t431.11\t436.99\t424.9\t425.4\t58938100\t69.2693\t4.4144\t-0.7386\t5.153\t385.4575\t388.5424\t403.2879\t13.7292\t1468197993.0\t100.0\t32.0\n2025-05-02 00:00:00\tMSFT\t431.74\t439.44\t429.985\t435.28\t30757434\t71.9919\t7.6354\t0.9362\t6.6992\t390.0587\t390.3161\t403.5912\t13.748\t1498955427.0\t100.0\t28.0\n2025-05-05 00:00:00\tMSFT\t432.87\t439.5\t432.11\t436.17\t20136053\t72.2306\t10.1427\t2.7775\t7.3652\t394.3062\t392.0549\t403.9004\t13.292\t1519091480.0\t100.0\t24.0\n*/",
+  "sample_queries": [
+    "SELECT symbol, COUNT(*) as count FROM stock_metrics GROUP BY symbol",
+    "SELECT symbol, date, close, volume FROM stock_metrics ORDER BY date DESC LIMIT 10",
+    "SELECT symbol, AVG(close) as avg_price, MAX(close) as max_price, MIN(close) as min_price FROM stock_metrics GROUP BY symbol",
+    "SELECT symbol, date, rsi, macd FROM stock_metrics WHERE rsi > 70 OR rsi < 30 ORDER BY date DESC LIMIT 20"
+  ]
+}

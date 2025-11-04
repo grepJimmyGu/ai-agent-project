@@ -1,0 +1,49 @@
+{
+  "company_ticker": "MU",
+  "total_files": 6,
+  "total_size_mb": 62.314605712890625,
+  "by_type": {
+    "0000723125-25-000009": {
+      "count": 1,
+      "total_size_mb": 14.976038932800293,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000723125-24-000019": {
+      "count": 1,
+      "total_size_mb": 8.720717430114746,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000723125-25-000021": {
+      "count": 1,
+      "total_size_mb": 8.83159065246582,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000723125-24-000047": {
+      "count": 1,
+      "total_size_mb": 7.635928153991699,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000723125-25-000028": {
+      "count": 1,
+      "total_size_mb": 21.92812442779541,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001104659-25-101237": {
+      "count": 1,
+      "total_size_mb": 0.22220611572265625,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

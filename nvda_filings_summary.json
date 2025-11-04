@@ -1,0 +1,49 @@
+{
+  "company_ticker": "NVDA",
+  "total_files": 6,
+  "total_size_mb": 44.04410934448242,
+  "by_type": {
+    "0001045810-25-000209": {
+      "count": 1,
+      "total_size_mb": 7.7459917068481445,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001045810-25-000116": {
+      "count": 1,
+      "total_size_mb": 7.138823509216309,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001045810-24-000316": {
+      "count": 1,
+      "total_size_mb": 8.156373023986816,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001045810-24-000264": {
+      "count": 1,
+      "total_size_mb": 8.462268829345703,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001045810-25-000023": {
+      "count": 1,
+      "total_size_mb": 11.754807472229004,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001045810-25-000207": {
+      "count": 1,
+      "total_size_mb": 0.7858448028564453,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

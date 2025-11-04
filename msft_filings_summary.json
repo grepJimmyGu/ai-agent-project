@@ -1,0 +1,55 @@
+{
+  "total_files": 7,
+  "total_size_mb": 155.75169467926025,
+  "by_type": {
+    "0001193125-25-245150": {
+      "count": 1,
+      "total_size_mb": 25.16199016571045,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-25-010491": {
+      "count": 1,
+      "total_size_mb": 25.980762481689453,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-25-061046": {
+      "count": 1,
+      "total_size_mb": 28.46269416809082,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-24-048288": {
+      "count": 1,
+      "total_size_mb": 23.167383193969727,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-24-118967": {
+      "count": 1,
+      "total_size_mb": 19.533708572387695,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000950170-25-100235": {
+      "count": 1,
+      "total_size_mb": 33.273383140563965,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001193125-25-225125": {
+      "count": 1,
+      "total_size_mb": 0.17177295684814453,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

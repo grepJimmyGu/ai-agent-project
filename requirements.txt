@@ -1,0 +1,45 @@
+# AI Agent Project Dependencies
+
+# Core LLM and AI Libraries
+openai>=1.0.0
+langchain>=0.2.6
+langgraph>=0.0.67
+langchain-openai>=0.1.15
+langchain-google-genai>=1.0.6
+
+# Document Processing
+sec-edgar-downloader>=5.2.0
+unstructured[pdf,html]>=0.14.9
+
+# Vector Store and Embeddings
+qdrant-client>=1.9.2
+fastembed>=0.2.7
+sentence-transformers>=3.0.1
+
+# Evaluation and Testing
+ragas>=0.1.9
+langsmith>=0.1.83
+
+# Web Search
+tavily-python>=0.3.3
+
+# Data Processing
+pandas>=2.2.2
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.1
+tqdm>=4.66.4
+pydantic>=2.0.0
+
+# Development and Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=6.0.0

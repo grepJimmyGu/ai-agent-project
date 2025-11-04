@@ -1,0 +1,35 @@
+{
+  "company_ticker": "TSLA",
+  "total_files": 4,
+  "total_size_mb": 19.591543197631836,
+  "by_type": {
+    "0001628280-25-003063": {
+      "count": 1,
+      "total_size_mb": 15.05722713470459,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001104659-25-087862": {
+      "count": 1,
+      "total_size_mb": 0.2543449401855469,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-045861": {
+      "count": 1,
+      "total_size_mb": 4.129638671875,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001628280-25-043530": {
+      "count": 1,
+      "total_size_mb": 0.15033245086669922,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

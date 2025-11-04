@@ -1,0 +1,42 @@
+{
+  "company_ticker": "AAPL",
+  "total_files": 5,
+  "total_size_mb": 29.456104278564453,
+  "by_type": {
+    "0000320193-24-000081": {
+      "count": 1,
+      "total_size_mb": 5.123873710632324,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000320193-25-000008": {
+      "count": 1,
+      "total_size_mb": 4.911686897277832,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000320193-25-000073": {
+      "count": 1,
+      "total_size_mb": 5.059028625488281,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000320193-25-000057": {
+      "count": 1,
+      "total_size_mb": 5.054289817810059,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000320193-24-000123": {
+      "count": 1,
+      "total_size_mb": 9.307225227355957,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

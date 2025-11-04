@@ -1,0 +1,49 @@
+{
+  "company_ticker": "ADM",
+  "total_files": 6,
+  "total_size_mb": 66.47138023376465,
+  "by_type": {
+    "0000007084-24-000054": {
+      "count": 1,
+      "total_size_mb": 12.192252159118652,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000007084-25-000042": {
+      "count": 1,
+      "total_size_mb": 12.508737564086914,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000007084-24-000026": {
+      "count": 1,
+      "total_size_mb": 12.227622985839844,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000007084-25-000022": {
+      "count": 1,
+      "total_size_mb": 9.90661907196045,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0000007084-25-000011": {
+      "count": 1,
+      "total_size_mb": 19.437881469726562,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001193125-25-213422": {
+      "count": 1,
+      "total_size_mb": 0.19826698303222656,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

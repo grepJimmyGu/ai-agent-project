@@ -1,0 +1,49 @@
+{
+  "company_ticker": "GOOGL",
+  "total_files": 6,
+  "total_size_mb": 60.02134418487549,
+  "by_type": {
+    "0001652044-25-000062": {
+      "count": 1,
+      "total_size_mb": 12.192096710205078,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001652044-25-000091": {
+      "count": 1,
+      "total_size_mb": 12.200407981872559,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001652044-25-000043": {
+      "count": 1,
+      "total_size_mb": 10.173809051513672,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001652044-24-000118": {
+      "count": 1,
+      "total_size_mb": 10.77165699005127,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001652044-25-000014": {
+      "count": 1,
+      "total_size_mb": 14.089335441589355,
+      "files": [
+        "full-submission.txt"
+      ]
+    },
+    "0001652044-25-000087": {
+      "count": 1,
+      "total_size_mb": 0.5940380096435547,
+      "files": [
+        "full-submission.txt"
+      ]
+    }
+  }
+}

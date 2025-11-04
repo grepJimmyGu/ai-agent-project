@@ -1,0 +1,115 @@
+# AI Agent Project .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.staging
+
+# API Keys and Secrets
+config/api-keys/*.key
+config/api-keys/*.secret
+*.pem
+*.key
+
+# Data Files
+data/
+*.csv
+# Exclude large JSON data files but keep config JSON files
+enriched_chunks/*.json
+processed_10k/**/*.json
+sec-edgar-filings/
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+# Keep small JSON config files
+!**/config/*.json
+!**/summary.json
+!**/meta.json
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Model Files
+models/*.bin
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Vector Store
+qdrant_data/
+vector_store/
+qdrant_storage/
+
+# Documentation Build
+docs/_build/
+site/
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Performance Profiling
+*.prof
+*.profile
