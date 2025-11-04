@@ -49,6 +49,7 @@ venv.bak/
 # API Keys and Secrets
 config/api-keys/*.key
 config/api-keys/*.secret
+config/api-keys/*.env
 *.pem
 *.key
 
